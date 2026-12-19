@@ -1,6 +1,6 @@
 # A9000 — An Amiga-inspired keyboard case for MiSTer FPGA
 
-![A9000 with a cream case, a mechanical keyboard and three dedicated MiSTer buttons above the keys](A9000.png)
+[![A9000 with a cream case, a mechanical keyboard and three dedicated MiSTer buttons above the keys](A9000.png)](https://youtu.be/knJ-qRsTzmU)
 
 **[Watch the A9000 build on YouTube](https://youtu.be/knJ-qRsTzmU)**
 
