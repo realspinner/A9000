@@ -2,6 +2,8 @@
 
 ![A9000 with a cream case, a mechanical keyboard and three dedicated MiSTer buttons above the keys](A9000.png)
 
+**[Watch the A9000 build on YouTube](https://youtu.be/knJ-qRsTzmU)**
+
 I’ve always loved the Amiga. I never had one of my own.
 
 There’s a moment in a great Amiga demo when the music and the pixels lock together and you find yourself wondering, *How on earth did they get that out of this machine?* Then the next part kicks in.
