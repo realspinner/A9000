@@ -1,0 +1,33 @@
+ID,Quantity,Process,X mm,Y mm,Z mm,File
+F1,1,FDM ABS,201.14,137.73,46.61,STL/01-frame/F1-front-left.stl
+F2,1,FDM ABS,162.36,137.73,46.61,STL/01-frame/F2-front-right.stl
+F3,1,FDM ABS,213.14,135.85,55.00,STL/01-frame/F3-rear-left.stl
+F4,1,FDM ABS,174.36,135.85,55.00,STL/01-frame/F4-rear-right-MT32.stl
+T1,1,FDM ABS,181.00,130.74,5.00,STL/02-tray/T1-front-left.stl
+T2,1,FDM ABS,182.50,129.24,5.00,STL/02-tray/T2-front-right.stl
+T3,1,FDM ABS,182.50,129.24,5.00,STL/02-tray/T3-rear-left.stl
+T4,1,FDM ABS,181.00,130.74,5.00,STL/02-tray/T4-rear-right.stl
+T5,3,FDM ABS,4.20,4.20,3.60,STL/02-tray/T5-locating-pin-4.2x3.6.stl
+T6,1,FDM ABS,4.20,4.20,2.60,STL/02-tray/T6-locating-pin-4.2x2.6.stl
+L1,1,FDM ABS,186.50,191.87,18.87,STL/03-lid/L1-surround-left.stl
+L2,1,FDM ABS,185.00,191.87,18.87,STL/03-lid/L2-surround-right.stl
+L3,1,FDM ABS,214.64,135.00,51.28,STL/03-lid/L3-grille-left.stl
+L4,1,FDM ABS,172.86,135.00,51.28,STL/03-lid/L4-grille-right.stl
+L5,1,FDM ABS,197.74,67.00,1.20,STL/03-lid/L5-guard-left.stl
+L6,1,FDM ABS,157.46,67.00,1.20,STL/03-lid/L6-guard-right.stl
+L7,1,FDM ABS,79.60,27.60,3.00,STL/03-lid/L7-A9000-badge.stl
+D1,1,FDM ABS,180.00,123.20,10.70,STL/04-internals/D1-keyboard-left.stl
+D2,1,FDM ABS,144.41,123.20,10.70,STL/04-internals/D2-keyboard-right.stl
+D3,1,FDM ABS,187.84,112.03,30.00,STL/04-internals/D3-deck-left.stl
+D4,1,FDM ABS,147.56,112.03,2.00,STL/04-internals/D4-deck-right.stl
+D5,13,FDM ABS,7.99,8.00,5.00,STL/04-internals/D5-deck-spacer.stl
+D6,13,FDM ABS,5.99,6.00,8.00,STL/04-internals/D6-deck-pin.stl
+D7,4,FDM ABS,11.99,11.99,5.00,STL/04-internals/D7-DE10-ring.stl
+D8,4,FDM ABS,9.59,9.60,20.00,STL/04-internals/D8-MT32-post.stl
+D9,2,FDM ABS,8.00,8.00,5.00,STL/04-internals/D9-stop.stl
+R1,1,FDM ABS,180.54,45.35,6.00,STL/05-rear/R1-USB-HDMI-VGA.stl
+R2,1,FDM ABS,140.26,45.35,6.00,STL/05-rear/R2-audio-LAN-power.stl
+R3,1,FDM ABS,12.70,23.40,6.20,STL/05-rear/R3-DC-retainer.stl
+K1,1,Resin,32.15,18.00,10.00,STL/06-keycaps-resin/K1-RESET.stl
+K2,1,Resin,32.15,18.00,10.00,STL/06-keycaps-resin/K2-MENU.stl
+K3,1,Resin,32.15,18.00,10.00,STL/06-keycaps-resin/K3-USER.stl
