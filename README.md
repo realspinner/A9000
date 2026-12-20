@@ -1,5 +1,7 @@
 # A9000 — An Amiga-inspired keyboard case for MiSTer FPGA
 
+[![License CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
 [![A9000 with a cream case, a mechanical keyboard and three dedicated MiSTer buttons above the keys](A9000.png)](https://youtu.be/knJ-qRsTzmU)
 
 **[Watch the A9000 build on YouTube](https://youtu.be/knJ-qRsTzmU)**
@@ -66,6 +68,18 @@ The case measures approximately **386 × 284 mm**. The large parts print in sect
 4. Follow the [illustrated assembly guide](assembling.pdf) alongside the [written instructions](making-instruction.md). The step numbers and part IDs match the drawings and STL filenames.
 
 The 3D models are supplied as print-ready STL files in millimetres. The [customization guide](customization.pdf) gives the dimensions you need to design replacement parts.
+
+## License
+
+Copyright © 2020–2026 Oleg Kochetov (Dr. Longman / PROXiUM).
+
+The A9000 case design, 3D models, PCB design and documentation are licensed under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/). The [full license text](LICENSE) is included in this repository.
+
+You're welcome to build your own A9000 and adapt it to your hardware. If you share the files or your modifications, credit Oleg Kochetov, link to the license and indicate any changes. Share adaptations under the same license.
+
+You may pay a 3D printing service or PCB manufacturer to make parts for your personal, non-commercial use. Those services have permission to make the parts on your behalf.
+
+For commercial manufacturing, distribution or sale of A9000 cases, parts or kits, please contact the author for a separate commercial license.
 
 ---
 
