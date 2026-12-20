@@ -69,6 +69,12 @@ The case measures approximately **386 × 284 mm**. The large parts print in sect
 
 The 3D models are supplied as print-ready STL files in millimetres. The [customization guide](customization.pdf) gives the dimensions you need to design replacement parts.
 
+## Support the project
+
+If you build an A9000, I’d love to see a photo of it on your desk.
+
+If you enjoyed the build and would like to support my next project, you can [leave a tip on Boosty](https://boosty.to/realspinner/donate).
+
 ## License
 
 Copyright © 2020–2026 Oleg Kochetov (Dr. Longman / PROXiUM).
