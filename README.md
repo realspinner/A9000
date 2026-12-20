@@ -75,6 +75,14 @@ If you build an A9000, I’d love to see a photo of it on your desk.
 
 If you enjoyed the build and would like to support my next project, you can [leave a tip on Boosty](https://boosty.to/realspinner/donate).
 
+## Greetings
+
+No PROXiUM release would be complete without greetings to my old friends **Asman**, **Dsteuz** and **Markoos**!
+
+Special greetings to **Manwe of SandS**. You wrote so much of the music for our intros, and it’s great to see you still active on the demoscene today.
+
+And to all sceners, past and present, wherever you are — greetings from *Dr. Longman / PROXiUM*!
+
 ## License
 
 Copyright © 2020–2026 Oleg Kochetov (Dr. Longman / PROXiUM).
