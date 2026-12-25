@@ -2,9 +2,9 @@
 
 [![License CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
-[![A9000 with a cream case, a mechanical keyboard and three dedicated MiSTer buttons above the keys](A9000.png)](https://youtu.be/knJ-qRsTzmU)
+[![A9000 with a cream case, a mechanical keyboard and three dedicated MiSTer buttons above the keys](A9000.png)](https://www.youtube.com/watch?v=YXQAk5DalSM)
 
-**[Watch the A9000 build on YouTube](https://youtu.be/knJ-qRsTzmU)**
+**[Watch the A9000 build on YouTube](https://www.youtube.com/watch?v=YXQAk5DalSM)**
 
 I’ve always loved the Amiga. I never had one of my own.
 
